@@ -1,0 +1,19 @@
+@"
+# Ambiente virtual
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Dados
+data/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente
+.env
+"@ | Out-File -Encoding utf8 .gitignore
